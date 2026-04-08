@@ -1,0 +1,23 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "dev": {
+      "description": "",
+      "cache": false
+    },
+    "build": {
+      "description": "",
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "dist/**"]
+    },
+    "lint": {
+      "description": "",
+    },
+    "typecheck": {
+      "description": "",
+    },
+    "format": {
+      "description": "",
+    },
+  }
+}
