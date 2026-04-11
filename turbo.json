@@ -1,23 +1,25 @@
 {
   "$schema": "https://turbo.build/schema.json",
   "tasks": {
-    "dev": {
-      "description": "",
-      "cache": false
+    "run_dev_worspace_sample_wip": {
+      "cache": false,
     },
-    "build": {
-      "description": "",
+    "run_build_worspace_sample_wip": {
+      "description": "do we really need it here ??? UNDERSTAND HOW TO USE TURBO",
       "dependsOn": ["^build"],
       "outputs": [".next/**", "dist/**"]
     },
     "lint": {
-      "description": "",
+      "description": "see how you can optimise based on docs",
     },
     "typecheck": {
-      "description": "",
+      "description": "see how you can optimise based on docs",
     },
     "format": {
-      "description": "",
+      "description": "see how you can optimise based on docs",
+    },
+    "test": {
+      "description": "see how you can optimise based on docs",
     },
   }
 }
